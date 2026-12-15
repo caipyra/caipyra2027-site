@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 56">
+    <rect x="0" y="0" width="80" height="56" fill="#FFFFFF"></rect>
+    <text x="40" y="10" text-anchor="middle" font-family="Roboto, sans-serif" font-size="5.5" font-weight="700" fill="#061B8E">MUNICÍPIO DE CAMPINAS</text>
+    <path d="M28 14 H52 V30 C52 38 40 43 40 43 C40 43 28 38 28 30 Z" fill="#061B8E"></path>
+    <path d="M40 19 C37 22 36 26 38 30 C35 28 33 25 34 22 C31 26 33 32 40 35 C47 32 49 26 46 22 C47 25 45 28 42 30 C44 26 43 22 40 19 Z" fill="#FFC300"></path>
+    <text x="40" y="51" text-anchor="middle" font-family="Roboto, sans-serif" font-size="5.5" font-weight="700" fill="#061B8E">SÃO PAULO</text>
+</svg>

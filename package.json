@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build": "bunx @tailwindcss/cli -i ./tailwind.css -o ./src/static/css/tailwind.css --minify --map ./src/static/css/tailwind.css.map",
+    "dev": "tailwindcss -i ./tailwind.css -o ./src/static/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "bun-plugin-tailwind": "^0.1.2",
+    "tailwindcss": "^4.3.5"
+  }
+}
